@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+    /* scroll-padding-top: 100px; */
+    scrollbar-width: none;
+}
+
+.kop-surat {
+    display: none; /* Default tidak terlihat */
+  }
+  
+  @media print {
+    .kop-surat {
+      display: block; /* Muncul hanya saat print */
+    }
+  }
+  
